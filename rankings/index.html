@@ -41,28 +41,30 @@
       </header>
       <div class="form-body">
         <ol class="ranked-list" id="ranked-players">
-          <li>Evan Modak</li>
-          <li>Dylan Elberson*</li>
-          <li>Andrew Bass</li>
-          <li>Kevin Chen*</li>
-          <li>Ameya Bakshi</li>
-          <li>Brandon Royalty</li>
-          <li>Michael Li</li>
-          <li>Mathew Frye*</li>
-          <li>William Aadland*</li>
-          <li>Shay Nelson</li>
-          <li>Gabe Vasquez</li>
-          <li>Jose Rujano Garcia*</li>
-          <li>Mark Miller</li>
-          <li>Varun Balla</li>
-          <li>Rachel Olafsson*</li>
-          <li>Kathan Patel</li>
-          <li>Jack Bell*</li>
-          <li>Ben Meyer</li>
-          <li>Bea Rayel*</li>
-          <li>Emma Hendricks</li>
-          <li>Ethan Kirkham</li>
-          <li>Lahari Gurram</li>
+          <li>Evan Modak <span class="elo">1895</span></li>
+          <li>Dylan Elberson <span class="elo">1861</span></li>
+          <li>Andrew Bass <span class="elo">1741</span></li>
+          <li>Michael Li <span class="elo">1724</span></li>
+          <li>Ameya Bakshi <span class="elo">1706</span></li>
+          <li>Gabe Vasquez <span class="elo">1638</span></li>
+          <li>Kevin Chen <span class="elo">1611</span></li>
+          <li>Brandon Royalty <span class="elo">1605</span></li>
+          <li>Shay Nelson <span class="elo">1586</span></li>
+          <li>William Aadland <span class="elo">1578</span></li>
+          <li>Mathew Frye <span class="elo">1572</span></li>
+          <li>Jose Rujano Garcia* <span class="elo">1531</span></li>
+          <li>Jack Bell <span class="elo">1455</span></li>
+          <li>Kathan Patel <span class="elo">1442</span></li>
+          <li>Mark Miller <span class="elo">1428</span></li>
+          <li>Oliver Hoeme* <span class="elo">1410</span></li>
+          <li>Ben Meyer <span class="elo">1359</span></li>
+          <li>Varun Balla <span class="elo">1356</span></li>
+          <li>Rachel Olafsson <span class="elo">1355</span></li>
+          <li>Bea Rayel <span class="elo">1249</span></li>
+          <li>Emma Hendricks <span class="elo">1227</span></li>
+          <li>Ethan Kirkham <span class="elo">1209</span></li>
+          <li>Megan Mayhew* <span class="elo">1191</span></li>
+          <li>Lahari Gurram <span class="elo">1170</span></li>
         </ol>
         <p>* Provisional: 3 or fewer scored matches.</p>
 
@@ -84,7 +86,6 @@
             <li>Jaden Gussis</li>
             <li>Sammy Hammill</li>
             <li>Sari Hart</li>
-            <li>Oliver Hoeme</li>
             <li>Izzy Jackson</li>
             <li>Matthew Ko</li>
             <li>Ruth Krause</li>
@@ -92,7 +93,6 @@
             <li>Christopher Lee</li>
             <li>Peter Linabery</li>
             <li>Sam Mayer</li>
-            <li>Megan Mayhew</li>
             <li>Kurt Mihm</li>
             <li>Zachary Del Mundo</li>
             <li>Emma Murphy</li>
@@ -140,7 +140,7 @@
 
     toggle.addEventListener('change', () => {
       if (toggle.checked) {
-        arnav.textContent = 'Arnav "Carlos Alcaraz" Gupta';
+        arnav.innerHTML = 'Arnav "Carlos Alcaraz" Gupta <span class="elo">1,000,000</span>';
         rankedPlayers.prepend(arnav);
       } else {
         arnav.textContent = unrankedName;

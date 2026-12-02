@@ -758,3 +758,10 @@ footer p {
     font-size: 0.875rem;
   }
 }
+
+.ranked-list .elo {
+  float: right;
+  color: #666;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
